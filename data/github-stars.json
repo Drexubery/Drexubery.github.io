@@ -1,5 +1,9 @@
 {
   "repositories": {
+    "TencentARC/WorldRender": {
+      "stars": 5,
+      "updated_at": "2026-12-08T14:28:06+00:00"
+    },
     "TencentARC/WorldCrafter": {
       "stars": 572,
       "updated_at": "2026-12-08T01:59:08+00:00"
