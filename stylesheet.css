@@ -119,16 +119,7 @@ h1 {
   transform: translate(-50%, -50%);
 }
 
-.role {
-  width: fit-content;
-  max-width: 100%;
-  margin: 0 auto 1em;
-  font-size: 16px;
-  line-height: normal;
-  text-align: left;
-}
-
-.intro-copy > p:not(.role) {
+.intro-copy > p {
   margin: 1em 0;
   text-align: justify;
   text-align-last: left;
@@ -323,7 +314,7 @@ h2 {
     grid-row: 2;
   }
 
-  .intro-copy > p:not(.role),
+  .intro-copy > p,
   .work-copy > p:last-child {
     text-align: left;
   }
