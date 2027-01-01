@@ -2,43 +2,43 @@
   "repositories": {
     "TencentARC/WorldRender": {
       "stars": 162,
-      "updated_at": "2027-01-01T07:00:01+00:00"
+      "updated_at": "2027-01-01T19:55:22+00:00"
     },
     "TencentARC/WorldCrafter": {
-      "stars": 586,
-      "updated_at": "2027-01-01T07:00:01+00:00"
+      "stars": 587,
+      "updated_at": "2027-01-01T19:55:22+00:00"
     },
     "TencentARC/Multics": {
       "stars": 111,
-      "updated_at": "2027-01-01T07:00:01+00:00"
+      "updated_at": "2027-01-01T19:55:23+00:00"
     },
     "Drexubery/ViewCrafter": {
       "stars": 1626,
-      "updated_at": "2027-01-01T07:00:02+00:00"
+      "updated_at": "2027-01-01T19:55:23+00:00"
     },
     "TrajectoryCrafter/TrajectoryCrafter": {
-      "stars": 904,
-      "updated_at": "2027-01-01T07:00:02+00:00"
+      "stars": 905,
+      "updated_at": "2027-01-01T19:55:24+00:00"
     },
     "Doubiiu/DynamiCrafter": {
-      "stars": 3003,
-      "updated_at": "2027-01-01T07:00:03+00:00"
+      "stars": 3002,
+      "updated_at": "2027-01-01T19:55:24+00:00"
     },
     "AILab-CVC/HiFi-123": {
       "stars": 67,
-      "updated_at": "2027-01-01T07:00:03+00:00"
+      "updated_at": "2027-01-01T19:55:25+00:00"
     },
     "PKU-YuanGroup/HoloTime": {
       "stars": 162,
-      "updated_at": "2027-01-01T07:00:03+00:00"
+      "updated_at": "2027-01-01T19:55:25+00:00"
     },
     "PKU-YuanGroup/UniWorld": {
       "stars": 898,
-      "updated_at": "2027-01-01T07:00:03+00:00"
+      "updated_at": "2027-01-01T19:55:25+00:00"
     },
     "PKU-YuanGroup/UniView": {
       "stars": 167,
-      "updated_at": "2027-01-01T07:00:02+00:00"
+      "updated_at": "2027-01-01T19:55:24+00:00"
     }
   }
 }
